@@ -6,3 +6,7 @@ a céggel. Az adminisztrátorok kezelhetik a notebookok adatait.
 
 
 http://renewnotebooks.nhely.hu
+
+Felhasználó:
+-Név: admin
+-Jelszó: Admin123!
